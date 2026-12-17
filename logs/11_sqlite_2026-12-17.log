@@ -1,0 +1,6 @@
+[2026-12-17 12:52:41] Skema database dibuat: kunjungan_wisata.db (5 objek)
+[2026-12-17 12:53:03] Data berhasil dimuat ke SQLite: {'kategori': 3, 'destinasi': 4, 'kunjungan': 60}
+[2026-12-17 12:54:42] Database dibuat dan diverifikasi sama dengan CSV v1.0.1
+[2026-12-17 12:55:13] Uji constraint selesai - semua LULUS
+[2026-12-17 12:55:40] 9 query analitik berhasil dijalankan
+[2026-12-17 12:56:24] ERD dan 3 grafik disimpan

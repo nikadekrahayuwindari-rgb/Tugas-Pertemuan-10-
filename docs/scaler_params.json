@@ -1,0 +1,26 @@
+{
+  "jumlah_pengunjung": {
+    "min": 51.0,
+    "max": 398.0,
+    "mean": 210.3,
+    "std_ddof0": 107.72562369278721
+  },
+  "pendapatan_rp": {
+    "min": 501862.0,
+    "max": 4934022.0,
+    "mean": 2787708.85,
+    "std_ddof0": 1343775.4968707238
+  },
+  "kelas_pengunjung_batas_qcut": [
+    51.0,
+    142.66666666666666,
+    264.9999999999999,
+    398.0
+  ],
+  "outlier_iqr_pendapatan_per_pengunjung": {
+    "q1": 7379.360533216784,
+    "q3": 26883.838958180484,
+    "batas_bawah": -21877.35710422877,
+    "batas_atas": 56140.55659562604
+  }
+}

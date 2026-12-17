@@ -1,0 +1,37 @@
+{
+  "kategori": {
+    "Budaya": 0,
+    "Pantai": 1,
+    "Pura": 2
+  },
+  "nama_destinasi": {
+    "Pantai Kuta": 0,
+    "Sanur": 1,
+    "Tanah Lot": 2,
+    "Ubud Palace": 3
+  },
+  "destinasi_ke_kategori": {
+    "Sanur": "Pantai",
+    "Pantai Kuta": "Pantai",
+    "Tanah Lot": "Pura",
+    "Ubud Palace": "Budaya"
+  },
+  "asal_pengunjung": {
+    "Domestik": 0,
+    "Mancanegara": 1
+  },
+  "sentimen": {
+    "Negatif": -1,
+    "Netral": 0,
+    "Positif": 1
+  },
+  "hari_dalam_minggu": {
+    "0": "Senin",
+    "1": "Selasa",
+    "2": "Rabu",
+    "3": "Kamis",
+    "4": "Jumat",
+    "5": "Sabtu",
+    "6": "Minggu"
+  }
+}

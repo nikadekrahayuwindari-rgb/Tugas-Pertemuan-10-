@@ -1,0 +1,15 @@
+kode,uji,hasil_diharapkan,hasil_aktual,status,pesan_sqlite
+U01,PRIMARY KEY: id_transaksi kembar,DITOLAK,DITOLAK,LULUS,UNIQUE constraint failed: kunjungan.id_transaksi
+U02,CHECK: jumlah_pengunjung = -1,DITOLAK,DITOLAK,LULUS,CHECK constraint failed: jumlah_pengunjung > 0
+U03,CHECK: jumlah_pengunjung = 0,DITOLAK,DITOLAK,LULUS,CHECK constraint failed: jumlah_pengunjung > 0
+U04,CHECK: pendapatan_rp negatif,DITOLAK,DITOLAK,LULUS,CHECK constraint failed: pendapatan_rp >= 0
+U05,CHECK: asal_pengunjung tidak baku ('Asing'),DITOLAK,DITOLAK,LULUS,"CHECK constraint failed: asal_pengunjung IN ('Domestik', 'Mancanegara')"
+U06,CHECK: format tanggal salah (DD/MM/YYYY),DITOLAK,DITOLAK,LULUS,CHECK constraint failed: tanggal GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]' AND date(tanggal) IS tanggal
+U07,CHECK: tanggal tidak ada di kalender,DITOLAK,DITOLAK,LULUS,CHECK constraint failed: tanggal GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]' AND date(tanggal) IS tanggal
+U08,CHECK: sentimen di luar daftar,DITOLAK,DITOLAK,LULUS,"CHECK constraint failed: sentimen IN ('Positif', 'Netral', 'Negatif')"
+U09,NOT NULL: tanggal kosong,DITOLAK,DITOLAK,LULUS,NOT NULL constraint failed: kunjungan.tanggal
+U10,FOREIGN KEY: id_destinasi tidak ada,DITOLAK,DITOLAK,LULUS,FOREIGN KEY constraint failed
+U11,UNIQUE: nama_destinasi kembar,DITOLAK,DITOLAK,LULUS,UNIQUE constraint failed: destinasi.nama_destinasi
+U12,FOREIGN KEY: hapus kategori yang dipakai,DITOLAK,DITOLAK,LULUS,FOREIGN KEY constraint failed
+U13,FOREIGN KEY: destinasi dengan kategori tak ada,DITOLAK,DITOLAK,LULUS,FOREIGN KEY constraint failed
+U14,POSITIF: data benar harus DITERIMA,DITERIMA,DITERIMA,LULUS,

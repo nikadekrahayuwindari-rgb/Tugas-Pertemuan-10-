@@ -1,0 +1,7 @@
+[2026-12-17 12:29:21] Checksum berkas mentah cocok dengan provenance - berkas utuh.
+[2026-12-17 12:40:27] Data mentah dibaca: 69 baris x 9 kolom.
+[2026-12-17 12:41:05] Spasi dirapikan. Entri log sejauh ini: 35
+[2026-12-17 12:43:17] Baris tidak valid dibuang: 3 -> sisa 66
+[2026-12-17 12:44:04] Duplikat dibersihkan. Sisa baris: 60
+[2026-12-17 12:45:01] Disimpan: data/interim/transaksi_bersih.csv (60 baris, 8 kolom)
+[2026-12-17 12:45:01] Disimpan: docs/cleaning_log.csv (175 catatan)

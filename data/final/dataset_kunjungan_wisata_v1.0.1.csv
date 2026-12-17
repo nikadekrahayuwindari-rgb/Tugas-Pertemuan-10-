@@ -1,0 +1,61 @@
+id_transaksi,tanggal,nama_destinasi,kategori,asal_pengunjung,jumlah_pengunjung,pendapatan_rp,ulasan,bulan,minggu_ke,nama_hari,is_akhir_pekan,asal_mancanegara,pendapatan_per_pengunjung,flag_outlier_ppp,jumlah_minmax,pendapatan_minmax,jumlah_zscore,pendapatan_zscore,kelas_pengunjung,kategori_kode,destinasi_kode,kategori_budaya,kategori_pantai,kategori_pura,sentimen
+1,2026-01-01,Sanur,Pantai,Mancanegara,319,4911723,Harga tiket terjangkau dan bersih.,1,1,Kamis,0,1,15397.25,0,0.772334,0.994969,1.009045,1.580632,Tinggi,1,1,0,1,0,Positif
+2,2026-01-02,Pantai Kuta,Pantai,Mancanegara,391,4493830,"parkir penuh, tapi pemandangan indah",1,1,Jumat,0,1,11493.17,0,0.979827,0.900682,1.67741,1.269647,Tinggi,1,0,0,1,0,Netral
+3,2026-01-03,Tanah Lot,Pura,Mancanegara,51,1061759,Pelayanan kurang ramah :(,1,1,Sabtu,1,1,20818.8,0,0.0,0.126326,-1.478757,-1.284403,Rendah,2,2,0,0,1,Negatif
+4,2026-01-04,Ubud Palace,Budaya,Domestik,337,3547037,Harga tiket terjangkau dan bersih.,1,1,Minggu,1,0,10525.33,0,0.824207,0.687063,1.176136,0.565071,Tinggi,0,3,1,0,0,Positif
+5,2026-01-05,Sanur,Pantai,Domestik,258,815244,Harga tiket terjangkau dan bersih.,1,2,Senin,0,0,3159.86,0,0.596542,0.070706,0.442792,-1.467853,Sedang,1,1,0,1,0,Positif
+6,2026-01-06,Sanur,Pantai,Mancanegara,98,3238603,Pelayanan kurang ramah :(,1,2,Selasa,0,1,33046.97,0,0.135447,0.617473,-1.042463,0.335543,Rendah,1,1,0,1,0,Negatif
+7,2026-01-07,Sanur,Pantai,Domestik,203,546668,"parkir penuh, tapi pemandangan indah",1,2,Rabu,0,0,2692.95,0,0.43804,0.010109,-0.067765,-1.66772,Sedang,1,1,0,1,0,Netral
+8,2026-01-08,Sanur,Pantai,Mancanegara,211,3763888,Pelayanan kurang ramah :(,1,2,Kamis,0,1,17838.33,0,0.461095,0.73599,0.006498,0.726445,Sedang,1,1,0,1,0,Negatif
+9,2026-01-09,Pantai Kuta,Pantai,Mancanegara,305,698266,Harga tiket terjangkau dan bersih.,1,2,Jumat,0,1,2289.4,0,0.731988,0.044313,0.879085,-1.554905,Tinggi,1,0,0,1,0,Positif
+10,2026-01-10,Tanah Lot,Pura,Mancanegara,388,3021468,Pelayanan kurang ramah :(,1,2,Sabtu,1,1,7787.29,0,0.971182,0.568483,1.649561,0.173957,Tinggi,2,2,0,0,1,Negatif
+11,2026-01-11,Ubud Palace,Budaya,Domestik,114,4775179,"parkir penuh, tapi pemandangan indah",1,2,Minggu,1,0,41887.54,0,0.181556,0.964161,-0.893938,1.479019,Rendah,0,3,1,0,0,Netral
+12,2026-01-12,Sanur,Pantai,Mancanegara,364,2519169,"parkir penuh, tapi pemandangan indah",1,3,Senin,0,1,6920.79,0,0.902017,0.455152,1.426773,-0.19984,Tinggi,1,1,0,1,0,Netral
+13,2026-01-13,Pantai Kuta,Pantai,Mancanegara,316,3680239,Tempatnya BAGUS sekali!!! recommended.,1,3,Selasa,0,1,11646.33,0,0.763689,0.717117,0.981196,0.664196,Tinggi,1,0,0,1,0,Positif
+14,2026-01-14,Tanah Lot,Pura,Mancanegara,77,1983012,Tempatnya BAGUS sekali!!! recommended.,1,3,Rabu,0,1,25753.4,0,0.074928,0.334182,-1.237403,-0.598833,Rendah,2,2,0,0,1,Positif
+15,2026-01-15,Ubud Palace,Budaya,Mancanegara,206,4723020,Harga tiket terjangkau dan bersih.,1,3,Kamis,0,1,22927.28,0,0.446686,0.952393,-0.039916,1.440204,Sedang,0,3,1,0,0,Positif
+16,2026-01-16,Ubud Palace,Budaya,Domestik,58,1570391,Pelayanan kurang ramah :(,1,3,Jumat,0,0,27075.71,0,0.020173,0.241085,-1.413777,-0.905894,Rendah,0,3,1,0,0,Negatif
+17,2026-01-17,Ubud Palace,Budaya,Mancanegara,297,4032052,Pelayanan kurang ramah :(,1,3,Sabtu,1,1,13575.93,0,0.708934,0.796494,0.804822,0.926005,Tinggi,0,3,1,0,0,Negatif
+18,2026-01-18,Pantai Kuta,Pantai,Domestik,150,4479538,Harga tiket terjangkau dan bersih.,1,3,Minggu,1,0,29863.59,0,0.285303,0.897458,-0.559755,1.259012,Sedang,1,0,0,1,0,Positif
+19,2026-01-19,Sanur,Pantai,Domestik,304,1984722,Harga tiket terjangkau dan bersih.,1,4,Senin,0,0,6528.69,0,0.729107,0.334568,0.869802,-0.59756,Tinggi,1,1,0,1,0,Positif
+20,2026-01-20,Ubud Palace,Budaya,Mancanegara,360,3627417,"parkir penuh, tapi pemandangan indah",1,4,Selasa,0,1,10076.16,0,0.89049,0.705199,1.389642,0.624887,Tinggi,0,3,1,0,0,Netral
+21,2026-01-21,Pantai Kuta,Pantai,Domestik,348,4701878,Pelayanan kurang ramah :(,1,4,Rabu,0,0,13511.14,0,0.855908,0.947623,1.278247,1.424471,Tinggi,1,0,0,1,0,Negatif
+22,2026-01-22,Pantai Kuta,Pantai,Domestik,398,501862,Harga tiket terjangkau dan bersih.,1,4,Kamis,0,0,1260.96,0,1.0,0.0,1.74239,-1.701063,Tinggi,1,0,0,1,0,Positif
+23,2026-01-23,Sanur,Pantai,Mancanegara,57,4394751,Tempatnya BAGUS sekali!!! recommended.,1,4,Jumat,0,1,77100.89,1,0.017291,0.878328,-1.42306,1.195916,Rendah,1,1,0,1,0,Positif
+24,2026-01-24,Sanur,Pantai,Domestik,291,718512,Tempatnya BAGUS sekali!!! recommended.,1,4,Sabtu,1,0,2469.11,0,0.691643,0.048881,0.749125,-1.539838,Tinggi,1,1,0,1,0,Positif
+25,2026-01-25,Pantai Kuta,Pantai,Mancanegara,193,3433674,"parkir penuh, tapi pemandangan indah",1,4,Minggu,1,1,17791.06,0,0.409222,0.661486,-0.160593,0.480709,Sedang,1,0,0,1,0,Netral
+26,2026-01-26,Pantai Kuta,Pantai,Mancanegara,178,4637902,Tempatnya BAGUS sekali!!! recommended.,1,5,Senin,0,1,26055.63,0,0.365994,0.933188,-0.299836,1.376862,Sedang,1,0,0,1,0,Positif
+27,2026-01-27,Sanur,Pantai,Mancanegara,260,1863012,Tempatnya BAGUS sekali!!! recommended.,1,5,Selasa,0,1,7165.43,0,0.602305,0.307108,0.461357,-0.688133,Sedang,1,1,0,1,0,Positif
+28,2026-01-28,Sanur,Pantai,Domestik,281,688654,"parkir penuh, tapi pemandangan indah",1,5,Rabu,0,0,2450.73,0,0.662824,0.042145,0.656297,-1.562058,Tinggi,1,1,0,1,0,Netral
+29,2026-01-29,Ubud Palace,Budaya,Mancanegara,226,4934022,Pelayanan kurang ramah :(,1,5,Kamis,0,1,21831.96,0,0.504323,1.0,0.145741,1.597226,Sedang,0,3,1,0,0,Negatif
+30,2026-01-30,Ubud Palace,Budaya,Domestik,94,2521069,Harga tiket terjangkau dan bersih.,1,5,Jumat,0,0,26819.88,0,0.123919,0.455581,-1.079595,-0.198426,Rendah,0,3,1,0,0,Positif
+31,2026-01-31,Sanur,Pantai,Domestik,59,2586338,Tempatnya BAGUS sekali!!! recommended.,1,5,Sabtu,1,0,43836.24,0,0.023055,0.470307,-1.404494,-0.149855,Rendah,1,1,0,1,0,Positif
+32,2026-02-01,Pantai Kuta,Pantai,Mancanegara,352,2622636,Tempatnya BAGUS sekali!!! recommended.,2,5,Minggu,1,1,7450.67,0,0.867435,0.478497,1.315379,-0.122843,Tinggi,1,0,0,1,0,Positif
+33,2026-02-02,Pantai Kuta,Pantai,Mancanegara,226,1515805,Pelayanan kurang ramah :(,2,6,Senin,0,1,6707.1,0,0.504323,0.228769,0.145741,-0.946515,Sedang,1,0,0,1,0,Negatif
+34,2026-02-03,Sanur,Pantai,Domestik,177,1360251,"parkir penuh, tapi pemandangan indah",2,6,Selasa,0,0,7685.03,0,0.363112,0.193673,-0.309119,-1.062274,Sedang,1,1,0,1,0,Netral
+35,2026-02-04,Tanah Lot,Pura,Mancanegara,55,1590555,Harga tiket terjangkau dan bersih.,2,6,Rabu,0,1,28919.18,0,0.011527,0.245635,-1.441625,-0.890888,Rendah,2,2,0,0,1,Positif
+36,2026-02-05,Pantai Kuta,Pantai,Domestik,194,2415319,"parkir penuh, tapi pemandangan indah",2,6,Kamis,0,0,12450.1,0,0.412104,0.431721,-0.15131,-0.277122,Sedang,1,0,0,1,0,Netral
+37,2026-02-06,Pantai Kuta,Pantai,Mancanegara,61,1469744,"parkir penuh, tapi pemandangan indah",2,6,Jumat,0,1,24094.16,0,0.028818,0.218377,-1.385928,-0.980792,Rendah,1,0,0,1,0,Netral
+38,2026-02-07,Sanur,Pantai,Mancanegara,210,4018958,"parkir penuh, tapi pemandangan indah",2,6,Sabtu,1,1,19137.9,0,0.458213,0.79354,-0.002785,0.916261,Sedang,1,1,0,1,0,Netral
+39,2026-02-08,Tanah Lot,Pura,Mancanegara,346,1811365,Pelayanan kurang ramah :(,2,6,Minggu,1,1,5235.16,0,0.850144,0.295455,1.259682,-0.726568,Tinggi,2,2,0,0,1,Negatif
+40,2026-02-09,Pantai Kuta,Pantai,Mancanegara,86,3555720,Tempatnya BAGUS sekali!!! recommended.,2,7,Senin,0,1,41345.58,0,0.100865,0.689023,-1.153857,0.571532,Rendah,1,0,0,1,0,Positif
+41,2026-02-10,Sanur,Pantai,Domestik,119,3924861,"parkir penuh, tapi pemandangan indah",2,7,Selasa,0,0,32982.03,0,0.195965,0.772309,-0.847524,0.846237,Rendah,1,1,0,1,0,Netral
+42,2026-02-11,Tanah Lot,Pura,Mancanegara,143,4372841,Harga tiket terjangkau dan bersih.,2,7,Rabu,0,1,30579.31,0,0.26513,0.873384,-0.624735,1.179611,Sedang,2,2,0,0,1,Positif
+43,2026-02-12,Pantai Kuta,Pantai,Mancanegara,99,2931271,Harga tiket terjangkau dan bersih.,2,7,Kamis,0,1,29608.8,0,0.138329,0.548132,-1.03318,0.106835,Rendah,1,0,0,1,0,Positif
+44,2026-02-13,Ubud Palace,Budaya,Mancanegara,367,2016486,Harga tiket terjangkau dan bersih.,2,7,Jumat,0,1,5494.51,0,0.910663,0.341735,1.454621,-0.573922,Tinggi,0,3,1,0,0,Positif
+45,2026-02-14,Pantai Kuta,Pantai,Mancanegara,273,3352030,Pelayanan kurang ramah :(,2,7,Sabtu,1,1,12278.5,0,0.639769,0.643065,0.582034,0.419952,Tinggi,1,0,0,1,0,Negatif
+46,2026-02-15,Tanah Lot,Pura,Domestik,185,2156194,Tempatnya BAGUS sekali!!! recommended.,2,7,Minggu,1,0,11655.1,0,0.386167,0.373256,-0.234856,-0.469956,Sedang,2,2,0,0,1,Positif
+47,2026-02-16,Ubud Palace,Budaya,Mancanegara,142,2960197,Pelayanan kurang ramah :(,2,8,Senin,0,1,20846.46,0,0.262248,0.554658,-0.634018,0.128361,Rendah,0,3,1,0,0,Negatif
+48,2026-02-17,Ubud Palace,Budaya,Domestik,364,542225,Harga tiket terjangkau dan bersih.,2,8,Selasa,0,0,1489.63,0,0.902017,0.009107,1.426773,-1.671026,Tinggi,0,3,1,0,0,Positif
+49,2026-02-18,Pantai Kuta,Pantai,Domestik,228,2776003,Tempatnya BAGUS sekali!!! recommended.,2,8,Rabu,0,0,12175.45,0,0.510086,0.5131,0.164306,-0.008711,Sedang,1,0,0,1,0,Positif
+50,2026-02-19,Ubud Palace,Budaya,Domestik,226,4854964,Pelayanan kurang ramah :(,2,8,Kamis,0,0,21482.14,0,0.504323,0.982163,0.145741,1.538393,Sedang,0,3,1,0,0,Negatif
+51,2026-02-20,Tanah Lot,Pura,Mancanegara,384,1788035,Pelayanan kurang ramah :(,2,8,Jumat,0,1,4656.34,0,0.959654,0.290191,1.61243,-0.743929,Tinggi,2,2,0,0,1,Negatif
+52,2026-02-21,Sanur,Pantai,Mancanegara,97,3778741,Tempatnya BAGUS sekali!!! recommended.,2,8,Sabtu,1,1,38956.09,0,0.132565,0.739341,-1.051746,0.737498,Rendah,1,1,0,1,0,Positif
+53,2026-02-22,Sanur,Pantai,Domestik,176,1986022,"parkir penuh, tapi pemandangan indah",2,8,Minggu,1,0,11284.22,0,0.360231,0.334862,-0.318401,-0.596593,Sedang,1,1,0,1,0,Netral
+54,2026-02-23,Sanur,Pantai,Mancanegara,261,963744,Harga tiket terjangkau dan bersih.,2,9,Senin,0,1,3692.51,0,0.605187,0.104211,0.47064,-1.357343,Sedang,1,1,0,1,0,Positif
+55,2026-02-24,Pantai Kuta,Pantai,Domestik,155,2126324,Tempatnya BAGUS sekali!!! recommended.,2,9,Selasa,0,0,13718.22,0,0.299712,0.366517,-0.513341,-0.492184,Sedang,1,0,0,1,0,Positif
+56,2026-02-25,Sanur,Pantai,Mancanegara,127,4757301,Pelayanan kurang ramah :(,2,9,Rabu,0,1,37459.06,0,0.21902,0.960128,-0.773261,1.465715,Rendah,1,1,0,1,0,Negatif
+57,2026-02-26,Pantai Kuta,Pantai,Domestik,74,3583403,Tempatnya BAGUS sekali!!! recommended.,2,9,Kamis,0,0,48424.36,0,0.066282,0.695268,-1.265251,0.592133,Rendah,1,0,0,1,0,Positif
+58,2026-02-27,Tanah Lot,Pura,Mancanegara,117,1716171,Pelayanan kurang ramah :(,2,9,Jumat,0,1,14668.13,0,0.190202,0.273977,-0.866089,-0.797408,Rendah,2,2,0,0,1,Negatif
+59,2026-02-28,Pantai Kuta,Pantai,Domestik,99,2594845,Pelayanan kurang ramah :(,2,9,Sabtu,1,0,26210.56,0,0.138329,0.472226,-1.03318,-0.143524,Rendah,1,0,0,1,0,Negatif
+60,2026-03-01,Pantai Kuta,Pantai,Domestik,83,3265621,"parkir penuh, tapi pemandangan indah",3,9,Minggu,1,0,39344.83,0,0.092219,0.623569,-1.181706,0.355649,Rendah,1,0,0,1,0,Netral

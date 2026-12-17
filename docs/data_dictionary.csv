@@ -1,0 +1,27 @@
+no,nama_kolom,tipe_data,deskripsi,satuan,aturan_nilai,asal_kolom,contoh
+1,id_transaksi,int64,ID unik transaksi harian (1 transaksi per hari),-,bilangan bulat unik 1..60,mentah (08),1
+2,tanggal,object,Tanggal kunjungan,YYYY-MM-DD,2026-01-01 s.d. 2026-03-01,"mentah, diseragamkan (08)",2026-01-01
+3,nama_destinasi,object,Nama objek wisata,-,Pantai Kuta | Sanur | Tanah Lot | Ubud Palace,"mentah, distandarkan (08)",Sanur
+4,kategori,object,Jenis objek wisata,-,Budaya | Pantai | Pura; satu destinasi = satu kategori,"mentah, kosong diisi (08)",Pantai
+5,asal_pengunjung,object,Asal pengunjung,-,Domestik | Mancanegara,"mentah, distandarkan (08)",Mancanegara
+6,jumlah_pengunjung,int64,Jumlah pengunjung pada transaksi,orang,> 0,"mentah, dijadikan angka (08)",319
+7,pendapatan_rp,int64,Pendapatan tiket,Rupiah,>= 0,"mentah, dijadikan angka (08)",4911723
+8,ulasan,object,Teks ulasan pengunjung,-,"teks bebas, tanpa spasi berlebih","mentah, dirapikan (08)",Harga tiket terjangkau dan bersih.
+9,bulan,int64,Nomor bulan dari tanggal,-,1..3,turunan (09),1
+10,minggu_ke,int64,Nomor minggu ISO 8601,-,1..9,turunan (09),1
+11,nama_hari,object,Nama hari dalam seminggu,-,Senin..Minggu,turunan (09),Kamis
+12,is_akhir_pekan,int64,Penanda Sabtu/Minggu,0/1,1 = akhir pekan,turunan (09),0
+13,asal_mancanegara,int64,Penanda pengunjung mancanegara,0/1,1 = Mancanegara,turunan (09),1
+14,pendapatan_per_pengunjung,float64,Pendapatan dibagi jumlah pengunjung,Rupiah/orang,2 desimal,"turunan (09), dibulatkan (10)",15397.25
+15,flag_outlier_ppp,int64,"Penanda outlier pendapatan_per_pengunjung (aturan IQR 1,5)",0/1,1 = di luar batas IQR; tidak dibuang,turunan (09),0
+16,jumlah_minmax,float64,jumlah_pengunjung skala min-max,-,"0..1, 6 desimal",turunan (09),0.772334
+17,pendapatan_minmax,float64,pendapatan_rp skala min-max,-,"0..1, 6 desimal",turunan (09),0.994969
+18,jumlah_zscore,float64,jumlah_pengunjung skala z-score,-,"rata-rata 0, std 1, 6 desimal",turunan (09),1.009045
+19,pendapatan_zscore,float64,pendapatan_rp skala z-score,-,"rata-rata 0, std 1, 6 desimal",turunan (09),1.580632
+20,kelas_pengunjung,object,Kelas jumlah pengunjung (tiga kuantil),-,Rendah | Sedang | Tinggi,turunan (09),Tinggi
+21,kategori_kode,int64,Kode label kategori,-,"Budaya=0, Pantai=1, Pura=2 (lihat mapping_kategori.json)",turunan (09),1
+22,destinasi_kode,int64,Kode label destinasi,-,urut abjad (lihat mapping_kategori.json),turunan (09),1
+23,kategori_budaya,int64,One-hot kategori Budaya,0/1,0 atau 1,turunan (09),0
+24,kategori_pantai,int64,One-hot kategori Pantai,0/1,0 atau 1,turunan (09),1
+25,kategori_pura,int64,One-hot kategori Pura,0/1,0 atau 1,turunan (09),0
+26,sentimen,object,Sentimen ulasan berbasis kamus kata,-,Positif | Netral | Negatif,turunan (09),Positif

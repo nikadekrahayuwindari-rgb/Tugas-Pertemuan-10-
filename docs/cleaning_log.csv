@@ -1,0 +1,176 @@
+langkah,id_transaksi,kolom,nilai_sebelum,nilai_sesudah,tindakan,alasan
+3-spasi,7,nama_destinasi,Sanur ,Sanur,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,29,nama_destinasi,  ubud palace ,ubud palace,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,41,nama_destinasi,  sanur ,sanur,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,49,nama_destinasi,Pantai  Kuta ,Pantai Kuta,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,51,nama_destinasi,Tanah  Lot ,Tanah Lot,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,21,nama_destinasi,  pantai kuta ,pantai kuta,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,39,nama_destinasi,  tanah lot ,tanah lot,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,49,nama_destinasi,Pantai  Kuta ,Pantai Kuta,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,60,nama_destinasi,  pantai kuta ,pantai kuta,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,44,nama_destinasi,  ubud palace ,ubud palace,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,57,nama_destinasi,Pantai  Kuta ,Pantai Kuta,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,26,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,29,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,32,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,13,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,35,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,52,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,43,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,47,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,42,asal_pengunjung,mancanegara ,mancanegara,trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,12,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,28,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,7,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,53,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,41,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,53,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,36,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,37,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,38,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,34,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,2,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,60,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,11,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,20,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+3-spasi,25,ulasan," parkir penuh, tapi pemandangan indah ","parkir penuh, tapi pemandangan indah",trim + rapikan spasi ganda,spasi di awal/akhir/ganda membuat nilai yang sama dianggap berbeda
+4-standardisasi,29,nama_destinasi,ubud palace,Ubud Palace,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,41,nama_destinasi,sanur,Sanur,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,19,nama_destinasi,SANUR,Sanur,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,48,nama_destinasi,UBUD PALACE,Ubud Palace,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,16,nama_destinasi,UBUD PALACE,Ubud Palace,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,38,nama_destinasi,SANUR,Sanur,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,9001,nama_destinasi,TEST,Test,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,34,nama_destinasi,SANUR,Sanur,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,6,nama_destinasi,SANUR,Sanur,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,18,nama_destinasi,PANTAI KUTA,Pantai Kuta,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,40,nama_destinasi,PANTAI KUTA,Pantai Kuta,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,21,nama_destinasi,pantai kuta,Pantai Kuta,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,39,nama_destinasi,tanah lot,Tanah Lot,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,60,nama_destinasi,pantai kuta,Pantai Kuta,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,44,nama_destinasi,ubud palace,Ubud Palace,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,20,nama_destinasi,UBUD PALACE,Ubud Palace,Title Case,satu destinasi harus punya satu penulisan
+4-standardisasi,50,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,28,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,7,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,26,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,5,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,29,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,32,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,13,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,53,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,41,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,49,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,53,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,35,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,31,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,19,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,10,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,36,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,22,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,59,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,24,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,37,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,48,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,55,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,46,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,52,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,16,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,38,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,8,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,50,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,34,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,51,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,2,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,43,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,3,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,23,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,47,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,18,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,27,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,15,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,30,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,45,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,21,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,33,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,39,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,49,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,60,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,42,asal_pengunjung,mancanegara,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,11,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,20,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,22,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,57,asal_pengunjung,domestik,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,4,asal_pengunjung,DOMESTIK,Domestik,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,25,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+4-standardisasi,27,asal_pengunjung,Asing,Mancanegara,domestik/DOMESTIK -> Domestik; mancanegara/Asing -> Mancanegara,dua kategori resmi: Domestik & Mancanegara
+5-angka,56,jumlah_pengunjung,127 orang,127,ubah ke bilangan bulat,buang kata 'orang' agar bisa dihitung
+5-angka,35,jumlah_pengunjung,55 orang,55,ubah ke bilangan bulat,buang kata 'orang' agar bisa dihitung
+5-angka,31,jumlah_pengunjung,59 orang,59,ubah ke bilangan bulat,buang kata 'orang' agar bisa dihitung
+5-angka,54,jumlah_pengunjung,261 orang,261,ubah ke bilangan bulat,buang kata 'orang' agar bisa dihitung
+5-angka,58,jumlah_pengunjung,117 orang,117,ubah ke bilangan bulat,buang kata 'orang' agar bisa dihitung
+5-angka,50,pendapatan_rp,Rp 4.854.964,4854964,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,7,pendapatan_rp,Rp 546.668,546668,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,56,pendapatan_rp,Rp 4.757.301,4757301,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,13,pendapatan_rp,Rp 3.680.239,3680239,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,53,pendapatan_rp,Rp 1.986.022,1986022,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,53,pendapatan_rp,Rp 1.986.022,1986022,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,19,pendapatan_rp,"1,984,722",1984722,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,10,pendapatan_rp,Rp 3.021.468,3021468,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,36,pendapatan_rp,"2,415,319",2415319,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,22,pendapatan_rp,Rp 501.862,501862,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,24,pendapatan_rp,Rp 718.512,718512,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,46,pendapatan_rp,Rp 2.156.194,2156194,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,50,pendapatan_rp,Rp 4.854.964,4854964,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,34,pendapatan_rp,Rp 1.360.251,1360251,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,23,pendapatan_rp,"4,394,751",4394751,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,30,pendapatan_rp,"2,521,069",2521069,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,20,pendapatan_rp,Rp 3.627.417,3627417,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,22,pendapatan_rp,Rp 501.862,501862,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,57,pendapatan_rp,Rp 3.583.403,3583403,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,4,pendapatan_rp,"3,547,037",3547037,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+5-angka,25,pendapatan_rp,"3,433,674",3433674,buang 'Rp' dan pemisah ribuan lalu ubah ke bilangan bulat,"Rp 4.854.964 / 1,984,722 -> 4854964 / 1984722"
+6-tanggal,12,tanggal,12/01/2026,2026-01-12,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,7,tanggal,07/01/2026,2026-01-07,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,5,tanggal,05/01/2026,2026-01-05,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,53,tanggal,22/02/2026,2026-02-22,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,53,tanggal,22/02/2026,2026-02-22,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,35,tanggal,04/02/2026,2026-02-04,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,10,tanggal,2026/01/10,2026-01-10,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,46,tanggal,15/02/2026,2026-02-15,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,54,tanggal,23/02/2026,2026-02-23,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,16,tanggal,16/01/2026,2026-01-16,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,38,tanggal,2026/02/07,2026-02-07,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,34,tanggal,2026/02/03,2026-02-03,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,6,tanggal,06/01/2026,2026-01-06,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,2,tanggal,02/01/2026,2026-01-02,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,27,tanggal,27/01/2026,2026-01-27,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,45,tanggal,2026/02/14,2026-02-14,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,39,tanggal,2026/02/08,2026-02-08,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,60,tanggal,01/03/2026,2026-03-01,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,42,tanggal,2026/02/11,2026-02-11,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,58,tanggal,2026/02/27,2026-02-27,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,44,tanggal,13/02/2026,2026-02-13,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,4,tanggal,2026/01/04,2026-01-04,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,25,tanggal,25/01/2026,2026-01-25,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+6-tanggal,27,tanggal,27/01/2026,2026-01-27,ubah ke format ISO YYYY-MM-DD,satu format baku; DD/MM/YYYY dibuktikan lewat pola ID
+7-baris-tidak-valid,62,(seluruh baris),"Pantai Kuta, jumlah=120, pendapatan=1500000, ulasan=Tanggal lupa diisi",(dihapus),hapus baris,tanggal kosong
+7-baris-tidak-valid,61,(seluruh baris),"Sanur, jumlah=-1, pendapatan=0, ulasan=uji coba input",(dihapus),hapus baris,baris uji/test; jumlah_pengunjung <= 0; tanggal di luar periode data
+7-baris-tidak-valid,9001,(seluruh baris),"Test, jumlah=0, pendapatan=0, ulasan=TEST - abaikan",(dihapus),hapus baris,baris uji/test; jumlah_pengunjung <= 0
+8-duplikat,53,(seluruh baris),"Sanur, 176",(dihapus),hapus duplikat persis (simpan kemunculan pertama),semua kolom identik dengan baris sebelumnya
+8-duplikat,50,(seluruh baris),"Ubud Palace, 226",(dihapus),hapus duplikat persis (simpan kemunculan pertama),semua kolom identik dengan baris sebelumnya
+8-duplikat,49,(seluruh baris),"Pantai Kuta, 228",(dihapus),hapus duplikat persis (simpan kemunculan pertama),semua kolom identik dengan baris sebelumnya
+8-duplikat,22,(seluruh baris),"Pantai Kuta, 398",(dihapus),hapus duplikat persis (simpan kemunculan pertama),semua kolom identik dengan baris sebelumnya
+8-duplikat,27,jumlah_pengunjung,285 (versi dibuang),260 (versi dipertahankan),hapus entri ke-2 untuk ID yang sama,ID harus unik; entri pertama dianggap asli - PERLU VERIFIKASI ke petugas loket
+8-duplikat,1,jumlah_pengunjung,344 (versi dibuang),319 (versi dipertahankan),hapus entri ke-2 untuk ID yang sama,ID harus unik; entri pertama dianggap asli - PERLU VERIFIKASI ke petugas loket
+9-kategori,59,kategori,pantai,Pantai,Title Case,"pantai -> Pantai, budaya -> Budaya"
+9-kategori,15,kategori,budaya,Budaya,Title Case,"pantai -> Pantai, budaya -> Budaya"
+9-kategori,45,kategori,pantai,Pantai,Title Case,"pantai -> Pantai, budaya -> Budaya"
+9-kategori,57,kategori,pantai,Pantai,Title Case,"pantai -> Pantai, budaya -> Budaya"
+9-kategori,12,kategori,,Pantai,isi dari destinasi,relasi destinasi->kategori 1-ke-1 (terbukti di data)
+9-kategori,28,kategori,,Pantai,isi dari destinasi,relasi destinasi->kategori 1-ke-1 (terbukti di data)
+9-kategori,53,kategori,,Pantai,isi dari destinasi,relasi destinasi->kategori 1-ke-1 (terbukti di data)
+9-kategori,38,kategori,,Pantai,isi dari destinasi,relasi destinasi->kategori 1-ke-1 (terbukti di data)
+9-kategori,47,kategori,,Budaya,isi dari destinasi,relasi destinasi->kategori 1-ke-1 (terbukti di data)
+9-kategori,9,kategori,,Pantai,isi dari destinasi,relasi destinasi->kategori 1-ke-1 (terbukti di data)
+10-kolom,(semua),keterangan,100% kosong,(kolom dihapus),hapus kolom,tidak mengandung informasi

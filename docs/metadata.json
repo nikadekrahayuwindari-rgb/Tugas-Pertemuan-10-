@@ -1,0 +1,58 @@
+{
+  "judul": "Dataset Kunjungan Objek Wisata Bali (bersih dan terstruktur)",
+  "versi": "1.0.1",
+  "tanggal_rilis": "2026-12-17",
+  "pembuat": {
+    "nama": "Ni Kadek Rahayu Windari",
+    "nim": "2501010176",
+    "email": "2501010176@instiki.ac.id",
+    "program_studi": "Informatika",
+    "institusi": "Institut Bisnis dan Teknologi Indonesia (INSTIKI)",
+    "mata_kuliah": "BIFP-243 Akuisisi dan Manajemen Data",
+    "dosen": "Dr. I Gede Totok Suryawan, S.Kom., M.T."
+  },
+  "sumber_data": {
+    "judul": "Transaksi kunjungan objek wisata Bali (mentah)",
+    "sumber": "Data contoh FIKTIF untuk praktikum BIFP-243 (disimulasikan sebagai ekspor formulir input petugas loket)",
+    "metode_akuisisi": "ekspor CSV dari formulir input, tanpa pengolahan",
+    "tanggal_akuisisi": "2026-12-11",
+    "periode_data": "2026-01-01 s.d. 2026-03-01",
+    "checksum_sha256": "f75f0e65b9de351ee694af1bf5d6fb05a7ea165f7f0ce69f80878fb5a2884673"
+  },
+  "jumlah_baris": 60,
+  "jumlah_kolom": 26,
+  "lisensi": "hanya untuk keperluan pembelajaran",
+  "data_pribadi": "tidak ada",
+  "alur_pemrosesan": [
+    "08_cleaning (69 -> 60 baris)",
+    "09_transformasi (8 -> 26 kolom)",
+    "10_dataset_final",
+    "11_sqlite"
+  ],
+  "berkas_rilis": [
+    {
+      "nama": "dataset_kunjungan_wisata_v1.0.0.csv",
+      "ukuran_byte": 13655,
+      "sha256": "141236a04d732896ec010d0f3462b5f9fe4246c7b2c8e652dbcad1c492ea97d7"
+    },
+    {
+      "nama": "dataset_kunjungan_wisata_v1.0.1.csv",
+      "ukuran_byte": 10740,
+      "sha256": "3fa852b0264305f6cd8a2b0c72e8993317f40ace1d26c35f41faa2a6a0ff7d0d"
+    }
+  ],
+  "dokumentasi_pendukung": [
+    "cleaning_log.csv",
+    "mapping_kategori.json",
+    "scaler_params.json",
+    "data_dictionary.csv",
+    "CHANGELOG.md"
+  ],
+  "keterbatasan": [
+    "Data contoh FIKTIF: hanya untuk pembelajaran, tidak mewakili kondisi pariwisata sebenarnya.",
+    "ID 1 dan 27 punya dua versi jumlah pengunjung berbeda; entri pertama dipertahankan dan perlu diverifikasi ke sumber.",
+    "pendapatan_per_pengunjung bervariasi sangat lebar (data simulasi) sehingga bukan harga tiket sebenarnya.",
+    "Sentimen memakai kamus kata sederhana, bukan model bahasa.",
+    "Periode hanya 60 hari (1 Jan - 1 Mar 2026): belum cukup untuk menyimpulkan pola musiman."
+  ]
+}

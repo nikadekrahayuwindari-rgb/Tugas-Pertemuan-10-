@@ -1,0 +1,4 @@
+[2026-12-17 12:49:58] Uji mutu v1.0.0: 11/13 lulus; gagal = ['Q11', 'Q12']
+[2026-12-17 12:50:30] v1.0.1 dirilis, semua uji lulus. Kolom terdampak: ['pendapatan_per_pengunjung', 'jumlah_minmax', 'pendapatan_minmax', 'jumlah_zscore', 'pendapatan_zscore']
+[2026-12-17 12:51:01] Disimpan: docs/data_dictionary.csv (26 kolom)
+[2026-12-17 12:51:30] Disimpan: data_dictionary.csv, metadata.json, CHANGELOG.md
